@@ -2,9 +2,9 @@
 
 Cloud & DevOps engineer, building on AWS with Terraform and GitHub Actions. Computer engineering student in Cairo.
 
-Portfolio: https://engabdalrhmanmohamed22.github.io/portfolio/
-LinkedIn: https://www.linkedin.com/in/abdalrahman-mohamed-farag/
-Email: eng.abdalrhman.mohamed@gmail.com
+- Portfolio: https://engabdalrhmanmohamed22.github.io/portfolio/
+- LinkedIn: https://www.linkedin.com/in/abdalrahman-mohamed-farag/
+- Email: eng.abdalrhman.mohamed@gmail.com
 
 ## Projects
 
