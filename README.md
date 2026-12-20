@@ -1,3 +1,5 @@
+[![Abdalrahman Aldessouki - Cloud & DevOps](assets/banner.gif)](https://engabdalrhmanmohamed22.github.io/portfolio/)
+
 # Hi, I'm Abdalrahman
 
 Cloud & DevOps engineer, building on AWS with Terraform and GitHub Actions. Computer engineering student in Cairo.
